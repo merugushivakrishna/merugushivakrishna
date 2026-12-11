@@ -1,97 +1,92 @@
-<h1 align="center">Hi 👋, I'm Merugu Shiva Krishna</h1>
+<div align="center">
 
-<h3 align="center">Entry-Level SOC Analyst | Cybersecurity Fresher</h3>
+# MERUGU SHIVA KRISHNA
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=SOC+Analyst+L1+Candidate;Splunk+SIEM+Practitioner;Blue+Team+Enthusiast;Cybersecurity+Learner" />
-</p>
+### Cybersecurity Student · Aspiring SOC Analyst (L1)
 
----
+Building practical foundations in security monitoring, log analysis, networking and incident response.
 
-## 👨‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/merugu-shiva-krishna-313b142bb)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/merugushivakrishna)
 
-- 🎓 B.Tech CSE Cybersecurity Student
-- 🔐 Aspiring SOC Analyst L1
-- 📊 Intermediate Knowledge of Splunk SIEM
-- 🛡️ Hands-on SOC Lab Practice
-- 🔍 Interested in Threat Detection & Incident Response
-- 🐧 Practicing Linux and Networking
-- 🎯 Looking for Entry-Level SOC Analyst Opportunities
-
-**Experience:** Academic projects and hands-on lab practice. No professional industry experience yet.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## PROFILE
 
-| Category | Skills |
-|---|---|
-| SIEM | Splunk |
-| Operating Systems | Linux, Kali Linux |
-| Networking | TCP/IP, DNS, HTTP, HTTPS |
-| Security Tools | Wireshark, Nmap |
-| Programming | Python |
-| SOC Skills | Log Analysis, Security Monitoring |
-| Security Concepts | Threat Detection, Incident Response |
+I am a B.Tech student specializing in Cybersecurity, focused on developing the technical skills required for an entry-level Security Operations Center (SOC) role.
+
+My learning is centered on understanding security events, investigating logs, recognizing suspicious activity and documenting findings. I use academic projects and controlled practice environments to strengthen these skills.
+
+**Career focus:** SOC Analyst L1 · Blue Team Operations · Security Monitoring
+
+> **Career stage:** Fresher. My experience currently comes from coursework, personal projects and self-directed labs; I do not claim professional SOC experience.
 
 ---
 
-## 🔎 SOC Analyst Skills
+## CORE SKILLS
 
-- Security Event Monitoring
-- SPL Search Queries
-- Log Investigation
-- Failed Login Analysis
-- Basic Threat Detection
-- Incident Response Fundamentals
-- Network Traffic Analysis
-
----
-
-## 🚀 Cybersecurity Projects
-
-### 1. Cybersecurity Incident Response
-Incident response project and security investigation.
-
-### 2. SOC L1 AI Agent
-SOC-focused automation and investigation project.
-
-### 3. AI Cybersecurity Operations Center
-Cybersecurity operations and incident response project.
+| Domain | Tools & concepts | Current level |
+|---|---|---|
+| SIEM | Splunk fundamentals, SPL basics | Learning / practicing |
+| Operating systems | Linux, Kali Linux | Foundational |
+| Networking | TCP/IP, DNS, HTTP/HTTPS | Foundational |
+| Network analysis | Wireshark, Nmap | Foundational |
+| Scripting | Python fundamentals | Learning |
+| SOC workflow | Log review, alert triage, incident response fundamentals | Practicing |
 
 ---
 
-## 📚 Currently Learning
+## FEATURED WORK
 
-- Advanced Splunk SPL
-- SIEM Alert Investigation
-- Windows Event Log Analysis
-- Linux Security Logs
-- Threat Intelligence
-- SOC L1 Investigation Workflow
+### Cybersecurity Incident Response
+A cybersecurity-focused project exploring incident investigation and response workflows.
 
----
+[**View repository →**](https://github.com/merugushivakrishna/Cybersecurity-Incident-Response)
 
-## 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=merugushivakrishna&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=merugushivakrishna&theme=tokyonight" />
-</p>
+*Project scope, implementation details and screenshots are documented in the repository.*
 
 ---
 
-## 🤝 Connect With Me
+## CERTIFICATIONS & PROFESSIONAL LEARNING
 
-<p align="center">
-<a href="https://github.com/merugushivakrishna">
-<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
-</a>
-</p>
+I share completed certifications and learning milestones on LinkedIn. New credentials will be added here as I complete and verify them.
+
+[**View certifications and updates on LinkedIn →**](https://www.linkedin.com/in/merugu-shiva-krishna-313b142bb)
 
 ---
 
-<h3 align="center">Learning | Practicing | Detecting | Securing 🔐</h3>
+## CURRENT LEARNING FOCUS
+
+- Splunk search fundamentals and security event investigation
+- Windows and Linux log analysis
+- Network traffic analysis
+- SOC alert triage and incident documentation
+- Threat intelligence fundamentals
+
+---
+
+## GITHUB ACTIVITY
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=merugushivakrishna&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=merugushivakrishna&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=merugushivakrishna&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## CONTACT
+
+- **LinkedIn:** [merugu-shiva-krishna](https://www.linkedin.com/in/merugu-shiva-krishna-313b142bb)
+- **GitHub:** [@merugushivakrishna](https://github.com/merugushivakrishna)
+
+<div align="center">
+
+*Learn continuously. Investigate carefully. Improve consistently.*
+
+</div>
